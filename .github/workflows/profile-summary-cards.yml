@@ -20,7 +20,7 @@ jobs:
         with:
           USERNAME: ${{ github.repository_owner }}
           # BRANCH_NAME is optional, default to main, branch name to push cards
-          BRANCH_NAME: "master"
+          BRANCH_NAME: "profile-summary-cards"
           # UTC_OFFSET is optional, default to zero. Ignored when TIME_ZONE is set.
           UTC_OFFSET: -5
           # TIME_ZONE is optional; use an IANA zone (e.g. Europe/Zurich) to handle daylight saving time.
