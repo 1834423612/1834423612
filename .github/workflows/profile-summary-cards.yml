@@ -5,27 +5,44 @@ on:
     - cron: "0 0 * * *"
   workflow_dispatch:
 
+# Serialize updates to the generated-card branch.
+concurrency:
+  group: profile-summary-cards
+  cancel-in-progress: false
+
 jobs:
   build:
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     name: generate-github-profile-summary-cards
     permissions:
       contents: write
 
     steps:
-      - uses: actions/checkout@v4
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
-        env: # default use ${{ secrets.SUMMARY_GITHUB_TOKEN }}, you should replace with your personal access token
+      # This action pushes the checked-out branch; its BRANCH_NAME input is unused.
+      - name: Checkout generated cards
+        uses: actions/checkout@v4
+        with:
+          ref: profile-summary-cards
+
+      - name: Verify cards branch
+        shell: bash
+        run: |
+          current_branch="$(git branch --show-current)"
+          upstream_branch="$(git rev-parse --abbrev-ref --symbolic-full-name '@{upstream}')"
+          if [[ "$current_branch" != "profile-summary-cards" || "$upstream_branch" != "origin/profile-summary-cards" ]]; then
+            printf 'Refusing to publish cards from %s (upstream: %s)\n' "$current_branch" "$upstream_branch" >&2
+            exit 1
+          fi
+          git config push.default simple
+
+      - name: Generate and publish cards
+        uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1 # v0.13.0
+        env:
           GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
-          # BRANCH_NAME is optional, default to main, branch name to push cards
-          BRANCH_NAME: "profile-summary-cards"
-          # UTC_OFFSET is optional, default to zero. Ignored when TIME_ZONE is set.
           UTC_OFFSET: -5
-          # TIME_ZONE is optional; use an IANA zone (e.g. Europe/Zurich) to handle daylight saving time.
           TIME_ZONE: "America/New_York"
-          # EXCLUDE is an optional comma seperated list of languages to exclude, defaults to ""
           EXCLUDE: ""
-          # AUTO_PUSH is optional, a boolean variable default to true, whether automatically push generated files to desired branch
           AUTO_PUSH: true
