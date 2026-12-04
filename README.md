@@ -15,209 +15,198 @@ Here are some ideas to get you started:
 <div>
   <div align="left">
 
-![Version](https://placehold.co/100x40/orange/white?text=V+24.715.1&font=oswald)
+![Version](https://placehold.co/100x40/orange/white?text=V+26.1203.1&font=oswald)
   </div>
 </div>
 
-<!-- Avatar 头像内容 -->
 <div align="center">
-<img style="border-radius: 50%;" src="https://gravatar.com/avatar/361a331e88af15ea5f7f81cdd60a6633e7bc4a69db43b236caae96cdcb1ddd03?s=1024" align="center" height="" width="100" />
-</div>  
+  <!-- Avatar 头像内容 -->
+  <img src="https://avatars.githubusercontent.com/u/49981661?v=4" width="96" height="96" alt="kjch's GitHub avatar" />
+  <h1>Hi, I'm kjch 👋😉</h1>
+  <p><strong>Information Systems @ The Ohio State University</strong></p>
+  <p>Web apps, data tools, and things I wanted to exist.</p>
+  <p>你好，我是 kjch。喜欢写代码、做设计，也喜欢折腾硬件。</p>
+  <p>
+    <a href="https://www.kjch.net/?utm=github_profile">Portfolio · 个人网站</a> ·
+    <a href="https://www.linkedin.com/in/kjch07/">LinkedIn · 领英</a>
+  </p>
+</div>
 
+## About me · 关于我
 
-<!-- Welcome 欢迎部分 -->
-### <div align="center">你好👋 我是kjch😉 欢迎来到我的Github页面</div>  
-### <div align="center">Hi👋 I'm kjch😉 Welcome to visit my Github profile page</div>  
-  
-
-<!-- Moe Counter 访问计数器 -->
-<div align="center">
-<img src="https://count.kjchmc.cn/get/@kjch-github-profile?theme=minecraft" align="center" height="" width="" />
-</div>  
-  
-
-<!-- Intro 个人介绍 -->
-- 😫👌是高中牲没错了
-
-- 💻会写代码（前端比较拿手，后端有点生熟）
-
-- ✒️另外对于CAD、UI设计；🛒运营电商；🍞烘焙；十分感兴趣/小有成就
-
-- 💿装机、电脑硬件~~捡垃圾~~（不是）方面也是超级热爱😋
-
-- 🎮游戏方面: Minecraft（10年老粉）、泰拉瑞亚、GTA5、FPS类游戏、模拟经营/养成类、原神 ~~(启动！)~~、崩坏：星穹铁道，是个半摆烂型Gamer🤣
-
-- 🤖现为Beachwood FRC `#695 Bison Robotics` Scouting组前后端开发成员 ~~（程序看着没问题，运行起来就是修不完的BUG以及需要时总是枯竭的界面设计灵感😫😭）~~，比赛时偶尔客串去维修🛠️
-
+- 🎓 Studying **Information Systems at The Ohio State University**.
+- 🛠️ I build websites and small tools, with an interest in how interfaces, data, and everyday workflows fit together.
+- 🤖 Previously part of **Beachwood FRC Team 695 · Bison Robotics**, working on scouting software and the team website.
+- 🎮 Outside code: **Minecraft, Genshin Impact, Honkai: Star Rail**, PC builds and server hardware, CAD and UI design, and baking.
 
 <details>
-<summary>🌏【English Version】🌎</summary>  
+<summary>用中文认识我</summary>
 
-----
-<!-- Intro 个人介绍英文版 English Version -->
-- 😫👌 I'm a High school student
+- 目前就读于 **俄亥俄州立大学（OSU）Information Systems（信息系统）专业**。
+- 喜欢从实际需求出发做网站和小工具，关注界面、数据和使用流程如何配合。
+- 曾参与 **Beachwood FRC #695 Bison Robotics**，负责过 Scouting 系统开发和队伍网站相关工作。
+- 写代码之外，也喜欢 Minecraft、原神、崩铁、装机与服务器硬件、CAD、UI 设计和烘焙。
 
-- 💻 Know some programming stuffs(Front-end is okay, back-end still needs to learn & practice)
-
-- ✒️ Also were interested/get some achievement in CAD, UI design; 🛒Running E-Commerce; 🍞Baking...
-
-- 💿 Super passionate about PC/Server installed, and computer hardware stuff ~~bought lots of second-hand hardware~~(just sometimes, haha) too😋!
-
-- 🎮 Gaming: Minecraft (10-year-old fan), Terraria, GTA5, FPS-type games, Sims/Farming, Genshin Impact(YES!), Honkai: Star Rail, lots of games to play(didn't have enough time!!)🤣
-
-- 🤖 Currently a front-end and back-end development member of the Beachwood FRC `#695 Bison Robotics` Scouting sub-team ~~(Sometimes the programs look fine, but when they are running, bugs come out and that can't be fixed, and my inspiration for interface design that always runs out when I need it😫😭)~~, sometimes during the competition might go to help to repair/install robot🛠️
-
-----
 </details>
 
-<br/>  
+## Selected projects · 精选项目
 
+### 🐸 [WahO! · 蛙O！](https://github.com/1834423612/osu-evaluation-info)
 
-## 我会的东西/了解的技术栈 (My Skill Set) 
-下面有些包括了我初学或是刚刚掌握一定基础的内容，还有一部分是我已经熟练可以运用了（多半是网站前端、各类工具及设计软件）  
-Some of the following include that I'm just starting to learn or have just gotten some basic skills, and some already have skilled use (mostly website front-end, bunch of software, and design software)  
+An independent, bilingual course explorer and planner for Ohio State students: course search, syllabi, teaching evaluations, and semester schedules.
 
+面向 OSU 学生的非官方双语选课工具，涵盖课程检索、教学大纲、教师评价和学期规划。
 
-<table><tr><td valign="top" width="33%">
+**Built with:** Next.js · React · TypeScript · Tailwind CSS · PostgreSQL
 
-### 前端 Frontend  
-<div align="center">  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://vuejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/vuejs-original-wordmark.svg" alt="Vue.js" height="50" /></a>  
-<a href="https://vitejs.dev/" target="_blank"><img style="margin:10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite" height="50" /></a> 
-<a href="https://nuxtjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nuxt.png" alt="Nuxt JS" height="50" /></a>  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="45" /></a>  
-<a href="https://sass-lang.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/sass-original.svg" alt="Sass" height="50" /></a>  
-<a href="https://jquery.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jquery.png" alt="jQuery" height="42" /></a>  
-<a href="https://www.tailwindcss.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="Tailwind CSS" height="50" /></a>  
-<a href="https://www.chartjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/logo-title.svg" alt="Chart.js" height="50" /></a>  
-</div>
+[Visit WahO!](https://osu-course.kjch.net/) · [Source & documentation](https://github.com/1834423612/osu-evaluation-info)
 
-</td><td valign="top" width="33%">
+### 🤖 [Scoutify · Android scouting app](https://github.com/1834423612/Scoutify-Android-App)
 
+An Android tablet app for FRC Team 695, with match and pit scouting forms, local data storage, and API integration.
 
+为 FRC #695 开发的 Android 平板侦察应用，用于比赛与 Pit Scouting 数据采集。
 
-### 后端/编程语言 Backend/Programming Language  
-<div align="center">  
-<a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="50" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="80" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="80" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://flask.palletsprojects.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flask.png" alt="Flask" height="50" /></a>  
-<a href="https://www.lua.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" alt="Lua" height="50" /></a>  
-<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="Csharp" height="50" /></a>    
-<a href="https://www.strapi.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/strapi.svg" alt="Strapi" height="50" /></a>  
-</div>
+**Built with:** Kotlin · Jetpack Compose · SQLDelight
 
-</td><td valign="top" width="33%">
+### 🦬 [Team 695 · Bison Robotics website](https://github.com/1834423612/Team-695-OfficialWebsite)
 
+The website project from my time with Beachwood's robotics team, bringing team information and robotics activities to the web.
 
+参与 FRC #695 期间开发的队伍网站，展示团队信息与机器人活动。
 
-### 开发工具 DevOps  
-<div align="center">  
-<a href="https://code.visualstudio.com/" target="_blank"><img style="margin:10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VSCode" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://git-scm.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://github.dev/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubcodespaces/githubcodespaces-original.svg" alt="Github Code Spaces" height="50" /></a>  
-<a href="https://about.gitlab.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gitlab.svg" alt="GitLab" height="50" /></a>  
-<a href="https://docs.microsoft.com/en-us/powershell/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powershell.png" alt="PowerShell" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>  
-<a href="https://cloud.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/google_cloud-icon.svg" alt="GCP" height="50" /></a>  
-<a href="https://www.latex-project.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/latex.png" alt="LaTeX" height="50" /></a>  
-<a href="https://www.blender.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/blender_community_badge_white.svg" alt="Blender" height="50" /></a>  
-<a href="https://wordpress.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/wordpress.png" alt="WordPress" height="50" /></a>  
-<a href="https://unity.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/unity.png" alt="Unity" height="50" /></a>  
-</div>
+**Built with:** Vue · TypeScript · Vite · Tailwind CSS
 
-</td></tr></table>  
+### 🧱 [Moe-counter-PHP](https://github.com/1834423612/Moe-counter-PHP)
 
-<br/>  
+A PHP + MySQL take on Moe-counter, including a Minecraft theme I made. Built on work from the original Moe-counter project and its PHP community.
 
+早期的 PHP + MySQL 网页访客计数器项目，在原项目及社区实现的基础上改造，并制作了 Minecraft 主题。
 
+**Built with:** PHP · MySQL
 
+[Source & credits](https://github.com/1834423612/Moe-counter-PHP)
 
-<table><tr><td valign="top" width="33%">
+<details>
+<summary>More from the archive · 其他作品与早期项目</summary>
 
-### 开发使用的操作系统 Operating System  
-<div align="center">  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://www.microsoft.com/windows" target="_blank"><img style="margin:10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="Windows" height="50" /></a>  
-<a href="https://www.android.com/" target="_blank"><img style="margin:10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-plain-wordmark.svg" alt="Android" height="65" /></a>  
-<a href="https://www.raspberrypi.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/raspberrypi.png" alt="Raspberry Pi" height="50" /></a>  
+- **[ZDSchool](https://github.com/1834423612/zdschool)** — A website presenting our Minecraft recreation of my former school. A mix of building, web design, and school memories.
+- **[makesome.cool](https://github.com/1834423612/makesome.cool)** — A community project for sharing free subdomains with interesting open-source projects.
 
-<a href="https://www.ubuntu.com/" target="_blank"><img style="margin:10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original-wordmark.svg" alt="Ubuntu" height="120" /></a>
-<a href="https://www.centos.org/" target="_blank"><img style="margin:10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/centos/centos-original-wordmark.svg" alt="CentOS" height="120" /></a>
-</div>
+</details>
 
-</td><td valign="top" width="33%">
+## My skill set · 我会的东西 / 了解的技术栈
 
-### Adobe全家桶/设计软件 Adobe/Design Tools Etc.
-<div align="center">  
-<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobe_illustrator-icon.svg" alt="Illustrator" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/indesign.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobeindesign.svg" alt="Adobe InDesign" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/premiere.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobepremierepro.png" alt="Premiere Pro" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/photoshop.html" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" alt="Photoshop" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/dreamweaver.html" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dreamweaver/dreamweaver-original.svg" alt="Dreamweaver " height="50" /></a>  
-<a href="https://www.adobe.com/in/products/aftereffects.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/aftereffects.png" alt="After Effects" height="50" /></a>  
-<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>  
-<a href="https://www.autodesk.com/products/autocad/" target="_blank"><img style="margin: 10px" src="https://upload.wikimedia.org/wikipedia/commons/6/6e/AutoCad_new_logo.svg" alt="AutoCAD" height="50" /></a>  
-<a href="https://www.solidworks.com/" target="_blank"><img style="margin: 10px" src="https://upload.wikimedia.org/wikipedia/en/d/d2/SolidWorks_Logo.svg" alt="SolidWorks" height="50" /></a>  
-</div>
+这里包含我正在学习、已有基础，以及在项目中使用过的技术和工具；熟悉程度各不相同。
 
-</td><td valign="top" width="33%">
+These are technologies and tools I've explored or used. My level of experience varies across them.
 
-### 运维 Operation and Maintenance (O&M)
-<div align="center">  
-<a href="https://www.openssh.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ssh/ssh-original-wordmark.svg" alt="SSH" height="80" /></a>  
-<a href="https://filezilla-project.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-original-wordmark.svg" alt="FileZilla" height="80" /></a>  
+### Frontend · 前端
 
-<a href="https://www.fortinet.com/" target="_blank"><img style="margin: 10px" src="https://www.fortinet.com/content/dam/fortinet/images/general/fortinet-logo.svg" alt="Fortinet" height="15" /></a>  
+<p>
+  <a href="https://www.w3schools.com/css/" title="CSS3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/css3.svg" /><img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" width="48" height="48" alt="CSS3" align="middle" /></picture></a> &ensp;
+  <a href="https://en.wikipedia.org/wiki/HTML5" title="HTML5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/html5.svg" /><img src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" width="48" height="48" alt="HTML5" align="middle" /></picture></a> &ensp;
+  <a href="https://www.javascript.com/" title="JavaScript"><img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" width="48" height="48" alt="JavaScript" align="middle" /></a> &ensp;
+  <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" width="48" height="48" alt="TypeScript" align="middle" /></a> &ensp;
+  <a href="https://vuejs.org/" title="Vue.js"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/vue-js.svg" /><img src="https://profilinator.rishav.dev/skills-assets/vuejs-original-wordmark.svg" width="48" height="48" alt="Vue.js" align="middle" /></picture></a> &ensp;
+  <a href="https://vitejs.dev/" title="Vite"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="48" height="48" alt="Vite" align="middle" /></a> &ensp;
+  <a href="https://nuxtjs.org/" title="Nuxt.js"><img src="https://profilinator.rishav.dev/skills-assets/nuxt.png" width="48" height="48" alt="Nuxt.js" align="middle" /></a> &ensp;
+  <a href="https://reactjs.org/" title="React"><img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" width="48" height="48" alt="React" align="middle" /></a> &ensp;
+  <a href="https://getbootstrap.com/docs/3.4/javascript/" title="Bootstrap"><img src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" width="48" height="48" alt="Bootstrap" align="middle" /></a> &ensp;
+  <a href="https://sass-lang.com/" title="Sass"><img src="https://profilinator.rishav.dev/skills-assets/sass-original.svg" width="48" height="48" alt="Sass" align="middle" /></a> &ensp;
+  <a href="https://jquery.com/" title="jQuery"><img src="https://profilinator.rishav.dev/skills-assets/jquery.png" width="50" height="48" alt="jQuery" align="middle" /></a> &ensp;
+  <a href="https://www.tailwindcss.com/" title="Tailwind CSS"><img src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" align="middle" /></a> &ensp;
+  <a href="https://www.chartjs.org/" title="Chart.js"><img src="https://profilinator.rishav.dev/skills-assets/logo-title.svg" width="48" height="48" alt="Chart.js" align="middle" /></a>
+</p>
 
-<a href="https://waf-ce.chaitin.cn/" target="_blank"><img style="margin: 10px" src="https://waf-ce.chaitin.cn/images/safeline.svg" alt="雷池WAF" height="50" /></a>
-<a href="https://bt.cn" target="_blank"><img style="margin: 10px" src="https://www.bt.cn/static/new/images/logo.svg" alt="BT Panel" height="50" /></a>  
+### Backend & languages · 后端 / 编程语言
 
-<a href="https://www.vmware.com/products/vsphere.html" target="_blank"><img style="margin:10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vsphere/vsphere-original-wordmark.svg" alt="VSphere" height="80"/></a>
-</div>
+<p>
+  <a href="https://www.php.net/" title="PHP"><img src="https://profilinator.rishav.dev/skills-assets/php-original.svg" width="48" height="48" alt="PHP" align="middle" /></a> &ensp;
+  <a href="https://www.mongodb.com/" title="MongoDB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/mongodb.svg" /><img src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" width="48" height="48" alt="MongoDB" align="middle" /></picture></a> &ensp;
+  <a href="https://nodejs.org/" title="Node.js"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/node-js.svg" /><img src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" width="48" height="48" alt="Node.js" align="middle" /></picture></a> &ensp;
+  <a href="https://www.nginx.com/" title="Nginx"><img src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" width="48" height="48" alt="Nginx" align="middle" /></a> &ensp;
+  <a href="https://www.python.org/" title="Python"><img src="https://profilinator.rishav.dev/skills-assets/python-original.svg" width="48" height="48" alt="Python" align="middle" /></a> &ensp;
+  <a href="https://www.mysql.com/" title="MySQL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/mysql.svg" /><img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" width="48" height="48" alt="MySQL" align="middle" /></picture></a> &ensp;
+  <a href="https://flask.palletsprojects.com/" title="Flask"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/flask.svg" /><img src="https://profilinator.rishav.dev/skills-assets/flask.png" width="37" height="48" alt="Flask" align="middle" /></picture></a> &ensp;
+  <a href="https://www.lua.org/" title="Lua"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" width="48" height="48" alt="Lua" align="middle" /></a> &ensp;
+  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" title="C#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" align="middle" /></a> &ensp;
+  <a href="https://www.strapi.io/" title="Strapi"><img src="https://profilinator.rishav.dev/skills-assets/strapi.svg" width="48" height="48" alt="Strapi" align="middle" /></a>
+</p>
 
-</td></tr></table>  
+### DevOps & tools · 开发工具
 
-<br/>  
+<p>
+  <a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="Visual Studio Code" align="middle" /></a> &ensp;
+  <a href="https://www.gnu.org/software/bash/" title="Bash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/bash.svg" /><img src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" width="48" height="48" alt="Bash" align="middle" /></picture></a> &ensp;
+  <a href="https://git-scm.com/" title="Git"><img src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" width="48" height="48" alt="Git" align="middle" /></a> &ensp;
+  <a href="https://github.dev/" title="GitHub Codespaces"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubcodespaces/githubcodespaces-original.svg" width="48" height="48" alt="GitHub Codespaces" align="middle" /></a> &ensp;
+  <a href="https://about.gitlab.com/" title="GitLab"><img src="https://profilinator.rishav.dev/skills-assets/gitlab.svg" width="50" height="48" alt="GitLab" align="middle" /></a> &ensp;
+  <a href="https://docs.microsoft.com/en-us/powershell/" title="PowerShell"><img src="https://profilinator.rishav.dev/skills-assets/powershell.png" width="48" height="48" alt="PowerShell" align="middle" /></a> &ensp;
+  <a href="https://www.docker.com/" title="Docker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/docker.svg" /><img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" width="48" height="48" alt="Docker" align="middle" /></picture></a> &ensp;
+  <a href="https://aws.amazon.com/" title="AWS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/aws.svg" /><img src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" width="48" height="48" alt="AWS" align="middle" /></picture></a> &ensp;
+  <a href="https://cloud.google.com/" title="GCP"><img src="https://profilinator.rishav.dev/skills-assets/google_cloud-icon.svg" width="48" height="48" alt="GCP" align="middle" /></a> &ensp;
+  <a href="https://www.latex-project.org/" title="LaTeX"><img src="https://profilinator.rishav.dev/skills-assets/latex.png" width="71" height="34" alt="LaTeX" align="middle" /></a> &ensp;
+  <a href="https://www.blender.org/" title="Blender"><img src="https://profilinator.rishav.dev/skills-assets/blender_community_badge_white.svg" width="37" height="48" alt="Blender" align="middle" /></a> &ensp;
+  <a href="https://wordpress.com/" title="WordPress"><img src="https://profilinator.rishav.dev/skills-assets/wordpress.png" width="48" height="48" alt="WordPress" align="middle" /></a> &ensp;
+  <a href="https://unity.com/" title="Unity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/unity.svg" /><img src="https://profilinator.rishav.dev/skills-assets/unity.png" width="47" height="48" alt="Unity" align="middle" /></picture></a>
+</p>
 
+### Operating systems · 开发使用的操作系统
 
+<p>
+  <a href="https://www.linux.org/" title="Linux"><img src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" width="48" height="48" alt="Linux" align="middle" /></a> &ensp;
+  <a href="https://www.microsoft.com/windows" title="Windows"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="48" height="48" alt="Windows" align="middle" /></a> &ensp;
+  <a href="https://www.android.com/" title="Android"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-plain-wordmark.svg" width="48" height="48" alt="Android" align="middle" /></a> &ensp;
+  <a href="https://www.raspberrypi.org/" title="Raspberry Pi"><img src="https://profilinator.rishav.dev/skills-assets/raspberrypi.png" width="38" height="48" alt="Raspberry Pi" align="middle" /></a> &ensp;
+  <a href="https://www.ubuntu.com/" title="Ubuntu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/ubuntu.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original-wordmark.svg" width="48" height="48" alt="Ubuntu" align="middle" /></picture></a> &ensp;
+  <a href="https://www.centos.org/" title="CentOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/centos.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/centos/centos-original-wordmark.svg" width="48" height="48" alt="CentOS" align="middle" /></picture></a>
+</p>
 
-## Connect with me  
-<div align="center">
-<a href="https://github.com/1834423612" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://gitlab.com/kjch" target="_blank">
-<img src=https://img.shields.io/badge/gitlab-330F63.svg?&style=for-the-badge&logo=gitlab&logoColor=white alt=gitlab style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/kjch0720" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>  
+### Adobe & design tools · Adobe / 设计软件
 
-</div>  
-  
+<p>
+  <a href="https://www.adobe.com/in/products/illustrator.html" title="Illustrator"><img src="https://profilinator.rishav.dev/skills-assets/adobe_illustrator-icon.svg" width="48" height="48" alt="Illustrator" align="middle" /></a> &ensp;
+  <a href="https://www.adobe.com/in/products/indesign.html" title="Adobe InDesign"><img src="https://profilinator.rishav.dev/skills-assets/adobeindesign.svg" width="49" height="48" alt="Adobe InDesign" align="middle" /></a> &ensp;
+  <a href="https://www.adobe.com/in/products/premiere.html" title="Premiere Pro"><img src="https://profilinator.rishav.dev/skills-assets/adobepremierepro.png" width="49" height="48" alt="Premiere Pro" align="middle" /></a> &ensp;
+  <a href="https://www.adobe.com/in/products/photoshop.html" title="Photoshop"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" width="48" height="48" alt="Photoshop" align="middle" /></a> &ensp;
+  <a href="https://www.adobe.com/in/products/dreamweaver.html" title="Dreamweaver"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dreamweaver/dreamweaver-original.svg" width="48" height="48" alt="Dreamweaver" align="middle" /></a> &ensp;
+  <a href="https://www.adobe.com/in/products/aftereffects.html" title="After Effects"><img src="https://profilinator.rishav.dev/skills-assets/aftereffects.png" width="49" height="48" alt="After Effects" align="middle" /></a> &ensp;
+  <a href="https://www.figma.com/" title="Figma"><img src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" width="48" height="48" alt="Figma" align="middle" /></a> &ensp;
+  <a href="https://www.autodesk.com/products/autocad/" title="AutoCAD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/autocad.svg" /><img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/AutoCad_new_logo.svg" width="128" height="40" alt="AutoCAD" align="middle" /></picture></a> &ensp;
+  <a href="https://www.solidworks.com/" title="SolidWorks"><img src="https://upload.wikimedia.org/wikipedia/en/d/d2/SolidWorks_Logo.svg" width="126" height="26" alt="SolidWorks" align="middle" /></a>
+</p>
 
-<!-- kjchmc.cn 个人主页名片 -->
-<div align="center">
-<a href="https://www.kjchmc.cn/" target="_blank"><img src="https://github.com/1834423612/1834423612/assets/49981661/54530053-add6-42de-8ef3-e6224bb45848" height="200" style="margin-top: 40px;" /></a>
-</div>
+### Operations & maintenance · 运维
 
-<br/>  
+<p>
+  <a href="https://www.openssh.com/" title="SSH"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/ssh.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ssh/ssh-original-wordmark.svg" width="48" height="48" alt="SSH" align="middle" /></picture></a> &ensp;
+  <a href="https://filezilla-project.org/" title="FileZilla"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-original-wordmark.svg" width="48" height="48" alt="FileZilla" align="middle" /></a> &ensp;
+  <a href="https://www.fortinet.com/" title="Fortinet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/fortinet.svg" /><img src="https://www.fortinet.com/content/dam/fortinet/images/general/fortinet-logo.svg" width="124" height="14" alt="Fortinet" align="middle" /></picture></a> &ensp;
+  <a href="https://waf-ce.chaitin.cn/" title="雷池 WAF"><img src="https://waf-ce.chaitin.cn/images/safeline.svg" width="44" height="48" alt="雷池 WAF" align="middle" /></a> &ensp;
+  <a href="https://bt.cn" title="宝塔面板 / BT Panel"><img src="https://www.bt.cn/static/new/images/logo.svg" width="89" height="48" alt="宝塔面板 / BT Panel" align="middle" /></a> &ensp;
+  <a href="https://www.vmware.com/products/vsphere.html" title="VMware vSphere"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/dark/vsphere.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vsphere/vsphere-original-wordmark.svg" width="48" height="48" alt="VMware vSphere" align="middle" /></picture></a>
+</p>
 
+## GitHub activity · 开发统计
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=1834423612&amp;theme=holi&amp;animation=rgb-soft" width="700" alt="kjch's GitHub contribution activity overview" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=1834423612&amp;theme=holi&amp;animation=rgb-soft" width="340" alt="Languages by repository count" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=1834423612&amp;theme=holi&amp;animation=rgb-soft" width="340" alt="Languages by commit count" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=1834423612&amp;theme=holi&amp;animation=rgb-soft" width="340" alt="kjch's GitHub contribution statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=1834423612&amp;theme=holi&amp;animation=rgb-soft&amp;utcOffset=0" width="340" alt="Distribution of commit activity by hour in UTC" />
+</p>
 
-## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=1834423612&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
+<p align="center"><sub>Activity hours are shown in UTC · 活跃时段按 UTC 展示</sub></p>
 
-<br/>  
+---
+
+For project questions or bug reports, please open an issue in the relevant repository. For a conversation, [contact to me](https://www.kjch.net/?utm=github_profile).
+
+项目反馈欢迎提交 Issue，也欢迎交流。
 
